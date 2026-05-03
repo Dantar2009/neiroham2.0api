@@ -7,7 +7,12 @@ dotenv.config()
 
 const app = express()
 
-app.use(cors())
+app.use(cors({
+    origin: [
+        "http://localhost:5173",
+        "https://твой-фронтенд.vercel.app"
+    ]
+}))
 app.use(express.json())
 
 const limiter = rateLimit({
