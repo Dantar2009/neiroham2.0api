@@ -9,8 +9,8 @@ const app = express()
 
 app.use(cors({
     origin: [
-        "http://localhost:5173",
-        "https://твой-фронтенд.vercel.app"
+        process.env.FRONTEND
+        
     ]
 }))
 app.use(express.json())
